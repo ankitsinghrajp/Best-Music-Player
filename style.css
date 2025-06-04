@@ -1,0 +1,130 @@
+*{
+    box-sizing: border-box;
+}
+/* Scrollbar Design */
+/* General Scrollbar Styles */
+::-webkit-scrollbar {
+    width: 12px; /* Scrollbar width */
+    height: 12px; /* Horizontal scrollbar height */
+}
+
+::-webkit-scrollbar-track {
+    background: linear-gradient(180deg, #000000, #1a1a1a); /* Sleek black gradient */
+    border-radius: 10px; /* Rounded edges for the track */
+    box-shadow: inset 0 0 5px rgba(255, 215, 0, 0.2); /* Subtle inner glow effect */
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(90deg, #FFD700, #FFC107); /* Golden gradient for the thumb */
+    border-radius: 10px; /* Rounded thumb edges */
+    border: 2px solid #1a1a1a; /* Padding effect with dark background */
+    box-shadow: 0 2px 5px rgba(255, 215, 0, 0.4); /* Golden glow effect */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(90deg, #FFE135, #FFD700); /* Brighter golden gradient on hover */
+    box-shadow: 0 2px 8px rgba(255, 215, 0, 0.6); /* Stronger golden glow effect on hover */
+}
+
+/* Horizontal Scrollbar Corner (optional) */
+::-webkit-scrollbar-corner {
+    background: #1a1a1a; /* Matches the dark theme */
+}
+
+
+.box-shadow{
+    box-shadow: 0 4px 6px rgba(52, 217, 15, 0.2), 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8), 
+    -1px -1px 2px rgba(255, 255, 255, 0.4);
+
+}
+
+.footer-shadow {
+    color: rgb(214, 213, 208); /* Grayish text color */
+    text-shadow: 2px 2px 5px black;
+
+}
+
+.card-hover-shadow:hover{
+    box-shadow: 0 4px 8px rgba(242, 209, 23, 0.3), 
+            0 6px 20px rgba(242, 209, 23, 0.2);
+  
+  }
+
+.card-shadow{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6), 
+            0 6px 20px rgba(0, 0, 0, 0.4);
+
+}
+
+.nav-shadow{
+    box-shadow: 0 4px 8px rgba(47, 40, 2, 0.3), 
+    0 6px 20px rgba(48, 41, 1, 0.2);
+}
+
+.signup-shadow{
+    box-shadow: 0 4px 8px rgba(255, 9, 79, 0.3), 
+    0 6px 20px rgba(255, 14, 62, 0.2);
+    cursor:pointer;
+}
+
+
+.li-hover-shadow:hover{
+    box-shadow: 0 4px 8px rgba(255, 9, 79, 0.3), 
+            0 6px 20px rgba(255, 14, 62, 0.2);
+            cursor:pointer;
+  
+  }
+
+.login-shadow{
+    text-shadow: 0 4px 8px rgb(0, 0, 0), 
+            0 6px 20px rgba(255, 14, 62, 0.2);
+            cursor:pointer;
+}
+
+.my-play{
+    opacity:0;
+    transition: all 1s ease-out;
+}
+
+.cryspy-hover:hover{
+    .my-play{
+        opacity:1;
+        bottom:80px;
+    }
+}
+
+.circle{
+    transition:0.5s;
+}
+.progress{
+    transition:0.5s;
+}
+
+
+
+
+.circle:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+    box-shadow: 0 0 12px rgba(128, 90, 213, 0.8), 0 0 8px rgba(0, 0, 255, 0.6);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .seekbar {
+    transition: box-shadow 0.3s ease;
+  }
+
+  .seekbar:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5), inset 0 0 8px rgba(255, 255, 255, 0.1);
+  }
+
+
+
+  /* Responsiveness */
+
+  .first{
+    z-index:1;
+  }
