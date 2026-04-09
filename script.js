@@ -34,7 +34,7 @@ let currentlyPlayingIndex = -1;
 // Fetch the list of songs
 async function getSongs(folder) {
     currFolder = folder;
-    const response = await fetch(`http://127.0.0.1:3000/${currFolder}/`);
+    const response = await fetch(`/api/songs/${currFolder}/`);
     const responseText = await response.text();
 
     const div = document.createElement("div");
