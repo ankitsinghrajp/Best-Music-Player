@@ -59,7 +59,6 @@ h2 {
 	padding: 0 20px;
 	transition: .5s ease;
 }
-.input-box input:focus,
 .input-box input:focus {
 	border-color: #11d9bb;
 }
